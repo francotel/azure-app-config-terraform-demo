@@ -18,7 +18,7 @@ async function initializeConfig() {
     appConfig = await load(connectionString, {
       refreshOptions: {
         enabled: true,
-        refreshIntervalInMs: 5000,
+        refreshIntervalInMs: 5_000,
       },
     });
     console.log("✅ Configuration loaded successfully!");
