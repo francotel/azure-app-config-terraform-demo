@@ -119,3 +119,5 @@ make import-config APP_CONFIG_NAME=app-config-demo
 
 # 4️⃣ Construir y correr el contenedor
 make dkr-build dkr-run
+
+![alt text](app-v1.gif)
